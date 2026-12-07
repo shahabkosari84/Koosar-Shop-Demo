@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="فروشگاه سلطنتی لوازم آرایشی و بهداشتی">
+  <title>Koosar Shop | فروشگاه زیبایی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+  <div class="announcement">تجربه‌ای سلطنتی از زیبایی <span>✦</span> ارسال رایگان برای سفارش‌های بالای ۲ میلیون تومان</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Koosar Shop - صفحه اصلی">
+      <img class="brand-logo" src="images/koosar-shop-logo.svg" alt="لوگوی Koosar Shop">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-link active">خانه</a>
+      <div class="nav-dropdown">
+        <a href="#categories" class="nav-link dropdown-trigger" aria-haspopup="true">دسته‌بندی‌ها <span class="dropdown-chevron">⌄</span></a>
+        <div class="dropdown-menu" id="categoryMenu" aria-label="دسته‌بندی‌ها">
+          <a href="#category-آرایش%20صورت%20و%20لب">آرایش صورت و لب</a>
+          <a href="#category-آرایش-چشم">آرایش چشم</a>
+          <a href="#category-مراقبت%20پوست%20و%20ضدآفتاب">مراقبت پوست و ضدآفتاب</a>
+          <a href="#category-مراقبت-مو">مراقبت مو</a>
+          <a href="#category-عطر%20و%20بهداشت">عطر و بهداشت</a>
+        </div>
+      </div>
+      <a href="#bestsellers" class="nav-link">پرفروش‌ها</a>
+      <a href="#about" class="nav-link">درباره ما</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="جستجو">⌕</button>
+      <a class="icon-btn account-link" href="#login" aria-label="ورود">♙</a>
+      <button class="icon-btn cart-button" id="cartButton" aria-label="سبد خرید">♧<span id="cartCount">0</span></button>
+    </div>
+  </header>
+  <div class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="نام محصول یا برند را جستجو کنید..."><button id="searchButton">جستجو</button></div>
+
+  <main>
+    <section class="view active-view" id="home">
+      <section class="hero section-wrap">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><i></i> THE ART OF BEAUTY</span>
+          <h1>زیبایی تو،<br><em>امضای سلطنتی</em> توست.</h1>
+          <p>در دنیایی از انتخاب‌های خاص، محصولات آرایشی و مراقبتی منتخب را با تجربه‌ای متفاوت کشف کن.</p>
+          <div class="hero-actions"><a class="btn btn-gold" href="#categories">کشف محصولات <span>←</span></a><a class="text-link" href="#bestsellers">مشاهده پرفروش‌ها</a></div>
+          <div class="hero-note"><span>✦</span> انتخابی برای درخشش هر روز تو</div>
+        </div>
+        <div class="hero-art reveal">
+          <div class="hero-ring ring-a"></div><div class="hero-ring ring-b"></div>
+          <div class="hero-orb"><img src="images/koosar-shop-logo.svg" alt="لوگوی Koosar Shop"></div>
+          <div class="floating-card card-top"><span>KOOSAR SELECTION</span><b>زیبایی، فراتر از انتظار</b></div>
+          <div class="floating-card card-bottom"><span>✧</span><b>اصالت در انتخاب</b><small>Curated for you</small></div>
+          <div class="hero-spark spark-a">✦</div><div class="hero-spark spark-b">✧</div>
+        </div>
+      </section>
+
+      <section class="section-wrap category-section" id="categories">
+        <div class="section-heading reveal"><div><span class="eyebrow">EXPLORE THE COLLECTION</span><h2>دنیای <em>زیبایی</em></h2></div><p>برای هر سلیقه و هر نیاز، انتخابی درخشان داریم.</p></div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </section>
+
+      <section class="promo-strip section-wrap reveal">
+        <div><span class="eyebrow">A LITTLE LUXURY</span><h2>لحظه‌ای برای <em>درخشش بیشتر</em></h2><p>منتخب پیشنهادهای ویژه با قیمت‌هایی وسوسه‌انگیز.</p></div>
+        <a href="#category-عطر%20و%20بهداشت" class="btn btn-outline">دیدن تخفیف‌ها <span>←</span></a>
+        <div class="promo-seal">KOOSAR<br><b>DEAL</b><small>✦ ✦ ✦</small></div>
+      </section>
+
+      <section class="section-wrap product-section" id="bestsellers">
+        <div class="section-heading reveal"><div><span class="eyebrow">MOST LOVED</span><h2>محصولات <em>پرفروش</em></h2></div><a class="text-link" href="#all-products">مشاهده همه ←</a></div>
+        <div class="product-grid" id="bestGrid"></div>
+      </section>
+      <section class="section-wrap product-section" id="discounts">
+        <div class="section-heading reveal"><div><span class="eyebrow">LIMITED OFFERS</span><h2>فرصت‌های <em>طلایی</em></h2></div><span class="soft-label">تخفیف‌های منتخب</span></div>
+        <div class="product-grid" id="discountGrid"></div>
+      </section>
+      <section class="section-wrap brand-section reveal">
+        <div class="section-heading"><div><span class="eyebrow">OUR PRESTIGE</span><h2>برندهای <em>منتخب</em></h2></div></div>
+        <div class="brand-list"><span>DIOR</span><span>CHANEL</span><span>YSL</span><span>CLINIQUE</span><span>LANCOME</span><span>THE ORDINARY</span></div>
+      </section>
+      <section class="newsletter section-wrap reveal"><div><span class="eyebrow">JOIN THE ROYAL CIRCLE</span><h2>از دنیای زیبایی جا نمان</h2><p>برای اطلاع از پیشنهادهای ویژه عضو خبرنامه شو.</p></div><form id="newsletterForm"><input type="email" placeholder="ایمیل شما" required><button class="btn btn-gold">عضویت</button></form></section>
+    </section>
+
+    <section class="view section-wrap inner-view" id="category">
+      <div class="breadcrumb"><a href="#home">خانه</a> / دسته‌بندی / <span id="categoryTitle">محصولات</span></div>
+      <div class="section-heading"><div><span class="eyebrow">ROYAL COLLECTION</span><h2 id="categoryHeading">محصولات <em>دسته‌بندی</em></h2></div></div>
+      <div class="filter-row"><div class="filter-tabs"><button class="filter-tab active" data-filter="all">همه محصولات</button><button class="filter-tab" data-filter="best">پرفروش‌ها</button><button class="filter-tab" data-filter="sale">تخفیف‌دار</button></div><select id="sortSelect" aria-label="مرتب‌سازی"><option value="default">مرتب‌سازی</option><option value="price-low">ارزان‌ترین</option><option value="price-high">گران‌ترین</option></select></div>
+      <div class="product-grid" id="categoryProducts"></div>
+    </section>
+
+    <section class="view section-wrap inner-view" id="all-products">
+      <div class="breadcrumb"><a href="#home">خانه</a> / همه محصولات</div><div class="section-heading"><div><span class="eyebrow">THE FULL COLLECTION</span><h2>تمام <em>محصولات</em></h2></div></div>
+      <div class="product-grid" id="allGrid"></div>
+    </section>
+
+    <section class="view section-wrap inner-view" id="login">
+      <div class="auth-shell"><div class="auth-decoration"><span class="eyebrow">WELCOME TO Koosar Shop</span><h2>زیبایی، از همین‌جا آغاز می‌شود.</h2><p>به جمع همراهان دنیای سلطنتی زیبایی بپیوند.</p><div class="auth-monogram">K</div></div>
+        <div class="auth-form-wrap"><div class="auth-switch"><button class="auth-tab active" data-auth="login">ورود</button><button class="auth-tab" data-auth="signup">ساخت حساب</button></div>
+          <form id="loginForm" class="auth-form"><h2>خوش برگشتی!</h2><p>برای ورود، اطلاعات حساب خود را وارد کن.</p><label>ایمیل یا شماره موبایل<input type="text" placeholder="example@email.com" required></label><label>رمز عبور<input type="password" placeholder="رمز عبور" required minlength="6"></label><div class="form-meta"><label class="remember"><input type="checkbox"> مرا به خاطر بسپار</label><a href="#login">فراموشی رمز؟</a></div><button class="btn btn-gold full-btn">ورود به حساب</button><small class="form-message" id="loginMessage"></small></form>
+          <form id="signupForm" class="auth-form hidden"><h2>عضویت در Koosar Shop</h2><p>حساب خود را بساز و تجربه‌ای خاص داشته باش.</p><label>نام و نام خانوادگی<input type="text" placeholder="نام شما" required></label><label>ایمیل<input type="email" placeholder="example@email.com" required></label><label>رمز عبور<input type="password" placeholder="حداقل ۶ کاراکتر" required minlength="6"></label><button class="btn btn-gold full-btn">ساخت حساب کاربری</button><small class="form-message" id="signupMessage"></small></form>
+        </div>
+      </div>
+    </section>
+
+    <section class="view section-wrap inner-view" id="about">
+      <div class="section-heading"><div><span class="eyebrow">OUR STORY</span><h2>داستان <em>Koosar Shop</em></h2></div></div>
+      <div class="about-layout"><div class="about-emblem">K<span>✦</span></div><div class="about-copy"><h2>زیبایی با انتخابی آگاهانه،<br><em>حسی ماندگار</em> می‌سازد.</h2><p class="editable-placeholder">اینجا درباره فروشگاه، داستان شکل‌گیری برند، ارزش‌ها، کیفیت محصولات و تعهد خود به مشتریان بنویسید...</p></div></div>
+      <div class="contact-panel"><div class="section-heading"><div><span class="eyebrow">LET'S CONNECT</span><h2>راه‌های <em>ارتباطی</em></h2></div><p>برای تکمیل اطلاعات، متن‌های راهنما را با اطلاعات واقعی فروشگاه جایگزین کنید.</p></div>
+        <div class="contact-grid">
+          <a class="contact-item contact-link" href="https://www.google.com/maps/search/?api=1&query=آدرس+فروشگاه" target="_blank" rel="noopener"><span>⌖</span><div><b>آدرس</b><p>[آدرس کامل فروشگاه را وارد کنید]</p></div></a>
+          <a class="contact-item contact-link" href="tel:+989000000000"><span>☎</span><div><b>شماره تماس</b><p>[شماره تماس را وارد کنید]</p></div></a>
+          <a class="contact-item contact-link" href="https://instagram.com/" target="_blank" rel="noopener"><span>◎</span><div><b>اینستاگرام</b><p>[آیدی پیج اینستاگرام]</p></div></a>
+          <a class="contact-item contact-link" href="https://t.me/" target="_blank" rel="noopener"><span>➤</span><div><b>تلگرام</b><p>[آیدی یا شماره تلگرام]</p></div></a>
+          <a class="contact-item contact-link" href="https://wa.me/989000000000" target="_blank" rel="noopener"><span>◉</span><div><b>واتساپ</b><p>[شماره واتساپ]</p></div></a>
+          <a class="contact-item contact-link" href="mailto:example@gmail.com"><span>✉</span><div><b>جیمیل</b><p>[آدرس Gmail فروشگاه]</p></div></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><a class="brand" href="#home" aria-label="Koosar Shop - صفحه اصلی"><img class="brand-logo footer-logo" src="images/koosar-shop-logo.svg" alt="لوگوی Koosar Shop"></a><p>زیبایی، هنر انتخاب جزئیات است.</p><div class="footer-links"><a href="#home">خانه</a><a href="#categories">دسته‌بندی‌ها</a><a href="#about">درباره ما</a><a href="#login">ورود / عضویت</a></div></div><div class="footer-bottom"><span>© 2026 Koosar Shop — تمامی حقوق محفوظ است.</span><span>CRAFTED WITH ✦ ELEGANCE</span></div></footer>
+
+  <div class="toast" id="toast"></div>
+  <div class="cart-drawer" id="cartDrawer"><div class="drawer-head"><h3>سبد خرید شما</h3><button id="closeCart">✕</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">هنوز محصولی انتخاب نکرده‌اید.</p></div><div class="cart-total"><span>جمع کل</span><b id="cartTotal">۰ تومان</b></div><button class="btn btn-gold full-btn" id="checkoutButton">ادامه فرایند خرید</button></div>
+  <div class="overlay" id="overlay"></div>
+</body>
+</html>
